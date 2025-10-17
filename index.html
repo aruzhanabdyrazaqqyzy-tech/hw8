@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Sunnyside agency landing page</title>
+
+  <style>
+•⁠  ⁠* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Barlow', sans-serif;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  width: 1275px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.we {
+  position: relative;
+  text-align: center;
+  color: white;
+}
+
+.we img {
+  width: 100%;
+  display: block;
+}
+
+.we h1 {
+  position: absolute;
+  top: 45%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-family: 'Fraunces', serif;
+  font-size: 3rem;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  color: white;
+}
+
+.logo {
+  position: absolute;
+  top: 20px;
+  left: 40px;
+  right: 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo img {
+  width: 120px;
+}
+
+.logo p {
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  margin: 0 10px;
+}
+
+.logo button {
+  background: white;
+  color: hsl(212, 27%, 19%);
+  border: none;
+  border-radius: 25px;
+  padding: 10px 20px;
+  font-family: 'Fraunces', serif;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.logo button:hover {
+  background-color: hsl(51, 100%, 49%);
+}
+
+.section {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.section img {
+  width: 50%;
+  height: auto;
+}
+
+.text {
+  width: 50%;
+  padding: 80px;
+}
+
+.text h2 {
+  font-family: 'Fraunces', serif;
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  color: hsl(212, 27%, 19%);
+}
+
+.text p {
+  color: hsl(210, 4%, 45%);
+  margin-bottom: 2rem;
+  font-size: 1rem;
+}
+
+.text a {
+  font-family: 'Fraunces', serif;
+  text-decoration: none;
+  color: hsl(212, 27%, 19%);
+  font-weight: 700;
+  text-transform: uppercase;
+  border-bottom: 4px solid hsl(51, 100%, 49%);
+}
+
+.chelly {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.chelly .block {
+  position: relative;
+  width: 50%;
+  text-align: center;
+}
+
+.chelly img {
+  width: 100%;
+  display: block;
+}
+
+.chelly .block .content {
+  position: absolute;
+  bottom: 15%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80%;
+  color: hsl(212, 27%, 19%);
+}
+
+.chelly h2 {
+  font-family: 'Fraunces', serif;
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.chelly p {
+  color: hsl(210, 4%, 45%);
+  font-size: 0.95rem;
+}
+
+
+.Client {
+  text-align: center;
+  padding: 4rem 2rem;
+  background: white;
+}
+
+.Client h3 {
+  font-family: 'Fraunces', serif;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  color: hsl(210, 4%, 45%);
+  margin-bottom: 3rem;
+}
+
+.testimonial-wrapper {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.testimonial {
+  width: 30%;
+  min-width: 250px;
+}
+
+.testimonial img {
+  border-radius: 50%;
+  width: 80px;
+  height: 80px;
+  margin-bottom: 1.5rem;
+}
+
+.testimonial p {
+  color: hsl(213, 9%, 39%);
+  margin-bottom: 1rem;
+}
+
+.testimonial h4 {
+  font-family: 'Fraunces', serif;
+}
+
+.foto {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.foto img {
+  width: 25%;
+  display: block;
+}
+
+
+.sunnyside {
+  background-color: hsl(168, 34%, 41%);
+  color: hsl(167, 40%, 24%);
+  text-align: center;
+  padding: 3rem 1rem;
+}
+
+.sunnyside p {
+  margin: 0.5rem;
+  font-weight: 600;
+}
+
+.sunnyside div img {
+  width: 24px;
+  margin: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.sunnyside div img:hover {
+  filter: brightness(200%);
+}
+.c{
+    border-radius: 50%;
+    width: 35px;
+    height: 35px;
+}
+
+    </style>
+
+</head>
+<body>
+    <div class="container">
+        <div class="we">
+            <img src="images/desktop/image-header.jpg" alt="" width="1275px" height="750px">
+            <h1>We Are Creatives</h1>
+            <div class="logo">
+                <img src="images/logo.svg" alt="">
+            <p>About</p> <p>Services</p> <p>Projects</p> <button>Contact</button>
+        </div>
+        <div class="egg">
+            <img src="images/desktop/image-transform.jpg" alt="">
+        </div>
+        <div class="egg text">
+            <h2>Transform your  <br>brand</h2>
+            <p>We are a full-service creative agency specializing in helping brands grow fast. Engage your clients through compelling visuals that do most of the marketing for you.</p>
+            <h5><a href="#">LEARN MORE</a></h5>
+        </div>
+        <div class="standOut">
+            <img src="images/desktop/image-stand-out.jpg" alt="">
+        </div>
+        <div class="standOut text">
+            <h2>Stand out to the right audience</h2>
+            <p> Using a collaborative formula of designers, researchers, photographers, videographers, and copywriters, we’ll build and extend your brand in digital places.</p>
+            <h5><a href="#">LEARN MORE</a></h5>
+        </div>
+        <div class="chelly">
+            <img src="images/desktop/image-graphic-design.jpg" alt="">
+            <img src="images/desktop/image-gallery-orange.jpg" alt="">
+            <h2>Graphic Design</h2>
+            <p>Great design makes you memorable. We deliver artwork that underscores your brand message and captures potential clients’ attention.</p>
+            <h2>Photography</h2>
+            <p>Increase your credibility by getting the most stunning, high-quality photos that improve your business image.</p>
+
+        </div>
+        <div class="с">
+            <h3>Client Testimonials</h3>
+            <div class="avatar">
+                <img src="images/image-emily.jpg" alt="">
+                <img src="images/image-thomas.jpg" alt="">
+                <img src="images/image-jennie.jpg" alt=""border-radius=50%;>
+            </div>
+            <p>We put our trust in Sunnyside and they delivered, making sure our needs were met and deadlines were always hit.</p> 
+            <p>Sunnyside’s enthusiasm coupled with their keen interest in our brand’s success made it a satisfying and enjoyable experience.</p>
+            <p>Incredible end result! Our sales increased over 400% when we worked with Sunnyside. Highly recommended!</p>
+            <h4>Emily R. <br> Marketing Director</h4> <h4>Thomas S. <br>Chief Operating Officer</h4> <h4>Jennie F. <br>Business Owner</h4>
+        </div>
+        <div class="foto">
+            <img src="images/desktop/image-gallery-milkbottles.jpg" alt="">
+            <img src="images/desktop/image-gallery-orange.jpg" alt="">
+            <img src="images/desktop/image-gallery-cone.jpg" alt="">
+            <img src="images/desktop/image-gallery-sugarcubes.jpg" alt="">
+        </div>
+        <div class="sunnyside">
+            <p>sunnyside</p>
+            <p>About</p> <p> Services</p> <p> Projects</p>
+            <div logo inert="">
+                <img src="images/icon-facebook.svg" alt="">
+                <img src="images/icon-instagram.svg" alt="">
+                <img src="images/icon-twitter.svg" alt="">
+                <img src="images/icon-pinterest.svg" alt="">
+            </div>
+        </div>
+
+
+        </div>
+        
+
+    </div>
+</body>
+</html>
